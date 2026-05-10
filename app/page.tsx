@@ -219,7 +219,11 @@ const packagingPercent =
 <Input
   label="Бажана маржа %"
   value={targetMargin}
-  setValue={setTargetMargin}
+  setValue={(value: number) =>
+    setTargetMargin(
+      Math.min(value, 80)
+    )
+  }
 />
 </div>
             <Input
