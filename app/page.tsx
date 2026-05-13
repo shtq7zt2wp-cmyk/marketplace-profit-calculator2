@@ -148,16 +148,49 @@ const packagingPercent =
   (packaging / totalExpenses) * 100
   return (
     <main className="min-h-screen bg-gray-50 text-black pb-24 lg:pb-0">
-      <section className="bg-black text-white">
-        <div className="max-w-6xl mx-auto px-6 py-6 md:py-8">
-          <h1 className="text-2xl md:text-3xl font-black mb-3">
-Калькулятор прибутку маркетплейсів України          </h1>
+      <section className="bg-white border-b">
+  <div className="max-w-6xl mx-auto px-4 md:px-6 py-6 md:py-8">
 
-          <p className="text-base md:text-lg text-gray-300 max-w-2xl">
-            Розрахунок прибутку, ROI та маржі для Rozetka, Prom, Allo, Epicentr, Kasta, Shafa та EVA.
-          </p>
+    <div className="flex items-center gap-3 mb-6">
+      <div className="w-12 h-12 rounded-2xl bg-black text-white flex items-center justify-center text-2xl font-black">
+        ₴
+      </div>
+
+      <div>
+        <h1 className="text-2xl md:text-3xl font-black leading-tight">
+          Marketplace Profit Calculator
+        </h1>
+
+        <p className="text-sm text-gray-500">
+          Калькулятор прибутку маркетплейсів України
+        </p>
+      </div>
+    </div>
+
+    <div className="flex flex-wrap gap-2 mb-6">
+      {[
+        'Rozetka',
+        'Prom',
+        'Allo',
+        'Epicentr',
+        'Kasta',
+        'Shafa',
+        'EVA',
+      ].map((item) => (
+        <div
+          key={item}
+          className="px-3 py-2 rounded-xl bg-gray-100 text-sm font-medium text-gray-700"
+        >
+          {item}
         </div>
-      </section>
+      ))}
+    </div>
+
+    <p className="text-base md:text-lg text-gray-500 max-w-3xl leading-relaxed">
+      Розрахунок чистого прибутку, ROI, маржі та мінімальної ціни продажу для продавців маркетплейсів України.
+    </p>
+  </div>
+</section>
 
       <section className="max-w-6xl mx-auto px-4 md:px-6 py-6 grid lg:grid-cols-2 gap-4 md:gap-6">
         
