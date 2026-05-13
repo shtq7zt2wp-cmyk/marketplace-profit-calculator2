@@ -158,37 +158,30 @@ const packagingPercent =
 
       <div>
         <h1 className="text-2xl md:text-3xl font-black leading-tight">
-          Marketplace Profit Calculator
+          Rozetka Profit Calculator
         </h1>
 
         <p className="text-sm text-gray-500">
-          Калькулятор прибутку маркетплейсів України
+          Калькулятор прибутку для продавців Rozetka
         </p>
       </div>
     </div>
 
     <div className="flex flex-wrap gap-2 mb-6">
-      {[
-        'Rozetka',
-        'Prom',
-        'Allo',
-        'Epicentr',
-        'Kasta',
-        'Shafa',
-        'EVA',
-      ].map((item) => (
-        <div
-          key={item}
-          className="px-3 py-2 rounded-xl bg-gray-100 text-sm font-medium text-gray-700"
-        >
-          {item}
-        </div>
-      ))}
+      {marketplaces.map((item) => (
+  <a
+    key={item}
+    href={`/${item.toLowerCase()}`}
+    className="px-3 py-2 rounded-xl bg-gray-100 text-sm font-medium text-gray-700 hover:bg-black hover:text-white transition"
+  >
+    {item}
+  </a>
+))}
     </div>
 
     <p className="text-base md:text-lg text-gray-500 max-w-3xl leading-relaxed">
-      Розрахунок чистого прибутку, ROI, маржі та мінімальної ціни продажу для продавців маркетплейсів України.
-    </p>
+      Розрахунок чистого прибутку, ROI, маржі та мінімальної ціни продажу для продавців Rozetka.
+      </p>
   </div>
 </section>
 
@@ -626,3 +619,11 @@ function FaqItem({
     </div>
   )
 }
+const marketplaces = [
+  'Prom',
+  'Epicentr',
+  'Kasta',
+  'Shafa',
+  'EVA',
+  'Rozetka Fulfillment',
+]
